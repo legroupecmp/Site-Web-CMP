@@ -138,6 +138,8 @@
   .plan-nom { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--or); margin-bottom: 0.8rem; }
   .plan-prix { font-family: var(--ff-titre); font-size: 2.8rem; font-weight: 700; color: var(--vert); line-height: 1; margin-bottom: 0.3rem; }
   .plan.featured .plan-prix { color: var(--beige); }
+  .plan-prix .taxes { font-family: var(--ff-corps); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--texte-doux); margin-left: 0.55rem; vertical-align: middle; white-space: nowrap; }
+  .plan.featured .plan-prix .taxes { color: rgba(242,237,228,0.7); }
   .plan-periode { font-size: 0.82rem; color: var(--texte-doux); margin-bottom: 1.8rem; }
   .plan.featured .plan-periode { color: rgba(242,237,228,0.65); }
   .plan-features { list-style: none; margin-bottom: 2rem; }
@@ -394,7 +396,7 @@
     <!-- FORFAIT A — Modifie le prix et les features ici -->
     <div class="plan">
       <div class="plan-nom">Forfait A</div>
-      <div class="plan-prix">45<sup style="font-size:1.2rem">$</sup></div>  <!-- ← Prix -->
+      <div class="plan-prix">45<sup style="font-size:1.2rem">$</sup><span class="taxes">taxes incluses</span></div>  <!-- ← Prix -->
       <div class="plan-periode">par mois — résiliable en tout temps</div>
       <ul class="plan-features">
         <li>Mini-formation gratuite incluse</li>
@@ -412,7 +414,7 @@
     <div class="plan featured">
       <div class="plan-badge">Le plus populaire</div>
       <div class="plan-nom">Forfait B</div>
-      <div class="plan-prix">1 899<sup style="font-size:1rem">$</sup></div>  <!-- ← Prix -->
+      <div class="plan-prix">1 800<sup style="font-size:1rem">$</sup><span class="taxes">taxes incluses</span></div>  <!-- ← Prix -->
       <div class="plan-periode">paiement unique — accès 1 an</div>
       <ul class="plan-features">
         <li>Mini-formation gratuite incluse</li>
@@ -430,7 +432,7 @@
     <!-- FORFAIT C — Modifie le prix et les features ici -->
     <div class="plan">
       <div class="plan-nom">Forfait C — Élite</div>
-      <div class="plan-prix">3 420<sup style="font-size:1rem">$</sup></div>  <!-- ← Prix -->
+      <div class="plan-prix">3 420<sup style="font-size:1rem">$</sup><span class="taxes">taxes incluses</span></div>  <!-- ← Prix -->
       <div class="plan-periode">3 mois intensifs + support 1 an</div>
       <ul class="plan-features">
         <li>Tout le Forfait B inclus</li>
